@@ -1,1 +1,1 @@
-# VP-Git
+# vp-git
